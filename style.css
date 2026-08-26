@@ -5,6 +5,9 @@ body{
     box-sizing: border-box;
     font-family: "Noto Naskh Arabic", serif;
 }
+button{
+    font-family: "Noto Naskh Arabic", serif;
+}
 .weather-search{
     width: 100%;
     height: 100vh;
@@ -20,6 +23,19 @@ body{
         display: flex;
         align-items: center;
         justify-content: center;
+        .search-value{
+            background-color: #0096c7;
+            cursor: pointer;
+            font-size: 18px;
+            color: white;
+            height: 40px;
+            border: none;
+            margin: 0px 10px;
+            border-radius: 4px;
+        }
+        .search-value:hover{
+            background-color: #0186b3;
+        }
         input{
             width: 40%;
             height: auto;
